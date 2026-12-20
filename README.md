@@ -42,18 +42,22 @@ UART · I2C · SPI · interrupts and timers · FreeRTOS · PCB design
 
 ---
 
-### 📜 QUEST LOG
+### ⚔️ MAIN QUEST
 
-**⚔️ MAIN QUEST: Embedded Systems, from the registers up**
+> *Build devices end to end: my own circuit boards, running firmware I write from the registers up.*
 
-- [x] Stage 1: C programming (pointers, bitwise operations, structs, multi-file builds, `volatile`)
-- [x] Stage 2: Build tools (terminal, compile and link stages, git, gdb)
-- [ ] Stage 3: How a microcontroller works (memory map, GPIO, clocks, interrupts, timers, ADC)
-- [ ] Stage 4: Protocols, datasheets and schematics (UART, I2C, SPI)
-- [ ] Stage 5: First firmware on the Renesas RA6E2 (register-level GPIO, UART, interrupts, PWM)
+**🛠️ NOW BUILDING: TARA (Terrain-Aware Rescue Assistant)**
+<br/>
+An off-grid rescue device on the Renesas RA6E2 (ARM Cortex-M33), built for VLSID 2027.
 
-**🔮 NEXT ARC: TARA (Terrain-Aware Rescue Assistant)**
-> *An off-grid rescue device on the Renesas RA6E2 platform. Unlocks after Stage 5.*
+**🐉 BOSS FIGHTS AHEAD**
+
+| Boss | Victory condition |
+| :--- | :--- |
+| **Bare Metal** | Drivers written straight from the reference manual, no vendor HAL |
+| **Real Time** | Multi-task FreeRTOS firmware with measured timing |
+| **Own Board** | A PCB I designed, booting firmware I wrote |
+| **Flagship** | One deep project, measured on real hardware and documented end to end |
 
 ---
 
