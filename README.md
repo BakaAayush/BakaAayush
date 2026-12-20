@@ -10,12 +10,36 @@
     <h1>BakaAayush</h1>
     <h3><code>[ CLASS: Embedded Engineer ]</code> &nbsp; <code>[ BUILD: Hardware + Firmware ]</code></h3>
     <p>
-      <em>Electrical engineering student building devices end to end, from the circuit board to the bare-metal firmware that runs it.</em>
+      <em>I build hardware that keeps working when everything else stops.</em>
     </p>
   </div>
 </div>
 
 <br clear="left"/>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+TARA%3A+off-grid+SOS+over+a+LoRa+mesh;Firmware+from+the+registers+up;Open+to+embedded+internships+and+collabs" alt="Typing intro" />
+</div>
+
+---
+
+### 🛰️ NOW BUILDING: TARA, *When the Towers Fall*
+
+In the 2018 Kerala floods, mobile networks went silent and rescue messages were relayed by hand. **TARA (Terrain-Aware Rescue Assistant)** is a pocket-sized, solar-rechargeable survival companion that keeps working when the towers, the internet and the grid are gone.
+
+- 📡 **LoRa SOS mesh:** one button press sends GPS, battery and needs hop by hop until a rescuer's unit answers
+- 🧭 **Offline navigation:** a compass arrow to the nearest shelter, hospital, high ground or water
+- 🔥 **Hazard sensing:** smoke, fumes and heat-stress warnings
+- 🎙️ **Voice SOS:** on-device keyword spotting for a trapped user
+- 📱 **Any phone as a screen:** pairs over BLE, even with no signal
+
+**Targets:** SOS across 3 hops in under 30 s · 48 h on one 18650 cell
+
+<img src="https://img.shields.io/badge/Renesas_RA6E2-2A289D?style=flat-square&logo=renesas&logoColor=white" />
+<img src="https://img.shields.io/badge/ARM_Cortex--M33-0091BD?style=flat-square&logo=arm&logoColor=white" />
+<img src="https://img.shields.io/badge/FreeRTOS-5B9A3D?style=flat-square" />
+<img src="https://img.shields.io/badge/LoRa_865--867_MHz-1F6FEB?style=flat-square" />
+<img src="https://img.shields.io/badge/VLSID-2027-8b5cf6?style=flat-square" />
 
 ---
 
@@ -30,27 +54,16 @@
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
 
-**// TRAINING NOW //**
+**// LEVELLING UP //**
 <br/>
 <img src="https://img.shields.io/badge/ARM_Cortex--M-0091BD?style=flat-square&logo=arm&logoColor=white" />
-<img src="https://img.shields.io/badge/Renesas_RA6E2-2A289D?style=flat-square&logo=renesas&logoColor=white" />
+<img src="https://img.shields.io/badge/Renesas_RA-2A289D?style=flat-square&logo=renesas&logoColor=white" />
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
-
-**// NEXT //**
-<br/>
-UART · I2C · SPI · interrupts and timers · FreeRTOS · PCB design
+<img src="https://img.shields.io/badge/UART_·_I2C_·_SPI-333333?style=flat-square" />
 
 ---
 
-### ⚔️ MAIN QUEST
-
-> *Build devices end to end: my own circuit boards, running firmware I write from the registers up.*
-
-**🛠️ NOW BUILDING: TARA (Terrain-Aware Rescue Assistant)**
-<br/>
-An off-grid rescue device on the Renesas RA6E2 (ARM Cortex-M33), built for VLSID 2027.
-
-**🐉 BOSS FIGHTS AHEAD**
+### 🐉 BOSS FIGHTS AHEAD
 
 | Boss | Victory condition |
 | :--- | :--- |
@@ -61,18 +74,22 @@ An off-grid rescue device on the Renesas RA6E2 (ARM Cortex-M33), built for VLSID
 
 ---
 
-### 🏅 COMPLETED QUESTS
+### 🏅 SHIPPED
 
-| Quest | What it is |
+| Build | What it does |
 | :--- | :--- |
-| [**SinricPro Home Automation**](https://github.com/BakaAayush/sinricpro-home-automation) | ESP8266 NodeMCU + 4-channel relay, controlled from the SinricPro app and voice assistants |
-| [**Stereo Calibration**](https://github.com/BakaAayush/Stereo-calibration) | Python + OpenCV pipeline that calibrates two webcams and builds real-time depth maps (SGBM) |
+| [**SinricPro Home Automation**](https://github.com/BakaAayush/sinricpro-home-automation) | ESP8266 + 4-channel relay: household lights switched from a phone app or by voice |
+| [**Stereo Calibration**](https://github.com/BakaAayush/Stereo-calibration) | Two webcams turned into a real-time 3D depth sensor with OpenCV and SGBM |
 
 ---
 
 ### 🌐 PARTY LINKS
 
 <div align="center">
+
+**Working on LoRa, disaster tech or embedded systems? Let's talk.**
+
+<br/>
 
 <a href="https://www.linkedin.com/in/aayush-anshuman-panda/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=121212" />
