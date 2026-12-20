@@ -8,9 +8,9 @@
 
   <div align="left">
     <h1>BakaAayush</h1>
-    <h3><code>[ CLASS: Embedded Systems Apprentice ]</code> &nbsp; <code>[ ORIGIN: Electrical Engineering ]</code></h3>
+    <h3><code>[ CLASS: Embedded Engineer ]</code> &nbsp; <code>[ BUILD: Hardware + Firmware ]</code></h3>
     <p>
-      <em>B.Tech Electrical Engineering student learning embedded firmware and hardware from the registers up.</em>
+      <em>Electrical engineering student building devices end to end, from the circuit board to the bare-metal firmware that runs it.</em>
     </p>
   </div>
 </div>
